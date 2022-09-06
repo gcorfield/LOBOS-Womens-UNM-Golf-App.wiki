@@ -1,0 +1,1 @@
+Functional Requirement #5 Add the ability to Users should be able to delete golf players statistics and details entries
